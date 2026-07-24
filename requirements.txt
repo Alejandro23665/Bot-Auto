@@ -1,0 +1,5 @@
+# ABBYY FlexiCapture Auto Boletas - Requirements
+# Install with: pip install -r requirements.txt
+
+pywinauto>=0.6.8
+pywin32>=306
